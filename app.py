@@ -11,11 +11,11 @@ from sqlalchemy.exc import SQLAlchemyError
 from werkzeug.security import check_password_hash, generate_password_hash
 import uuid
 from werkzeug.utils import secure_filename
-from ml.soil_photo_model import predict_soil_texture
-from ml.rotation_optimizer import generate_rotation
-from ml.companion_engine import get_companions
-from ml.carbon_estimator import estimate_rotation_carbon
-from ml.water_filter import (
+from soil_photo_model import predict_soil_texture
+from rotation_optimizer import generate_rotation
+from companion_engine import get_companions
+from carbon_estimator import estimate_rotation_carbon
+from water_filter import (
     evaluate_water_availability,
     filter_recommendations_by_water
 )
